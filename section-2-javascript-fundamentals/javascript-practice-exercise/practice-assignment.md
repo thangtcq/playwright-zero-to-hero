@@ -2,57 +2,22 @@
 
 **Car rental recommendation (family size & distance)**
 
-This exercise summarizes the basics from **Section 2: JavaScript Fundamentals**. You will use **logical operators**, **conditional statements**, and **functions**.
+## Table of contents
+
+- Introduction
+- Related topics in this course
+- Task
+- Requirements
+- Example skeleton (optional)
+- Hints
 
 ---
 
-## Đề bài
+## Introduction
 
-Bạn cần tạo một **hàm JavaScript** để **gợi ý loại xe** mà một gia đình nên chọn khi **đặt chỗ thuê xe** (car rental), dựa trên **hai biến**:
+This exercise summarizes the basics from **Section 2: JavaScript Fundamentals**. You will use **logical operators**, **conditional statements**, and **functions**.
 
-1. **Quy mô gia đình** — số người trong gia đình (family size).
-2. **Quãng đường dự kiến lái** — tính bằng **dặm (miles)**.
-
-Đây là bài tập **tổng hợp** kiến thức cơ bản đã học trong mô-đun **JavaScript fundamentals**: biến, **câu lệnh điều kiện** (`if` / `else if` / `else`), **toán tử logic** (`&&`, …) và **hàm có `return`**.
-
-### Yêu cầu
-
-1. Tạo **hai biến** tên **`familySize`** và **`plannedDistanceToDrive`**, gán giá trị ban đầu, ví dụ:
-   - `familySize` → `2`
-   - `plannedDistanceToDrive` → `100`
-
-2. Tạo hàm tên **`recommendedCar`**, nhận **`familySize`** và **`plannedDistanceToDrive`** làm **tham số** (và khi gọi hàm thì **truyền** hai biến đó vào dưới dạng **đối số**).
-
-3. Trong thân hàm, viết **luồng điều kiện** đúng theo bảng sau (có thể dùng `if` / `else if` và toán tử logic khi cần):
-
-   | Điều kiện | Giá trị hàm phải `return` |
-   |-----------|---------------------------|
-   | `familySize` **≤ 4** **và** quãng đường **&lt; 200** dặm | `"Tesla"` |
-   | `familySize` **≤ 4** **và** quãng đường **≥ 200** dặm | `"Toyota Camry"` |
-   | `familySize` **> 4** | `"Minivan"` |
-
-   *(Nếu `familySize` lớn hơn 4 thì luôn gợi ý **Minivan**, không phụ thuộc quãng đường — theo đúng ba nhánh đề bài.)*
-
-4. Hàm phải **`return`** một **chuỗi** tên xe (ví dụ `"Tesla"`), để bạn có thể `console.log(recommendedCar(...))` hoặc dùng kết quả ở chỗ khác.
-
-### Gợi ý
-
-- Khi cần **cả hai** điều kiện cùng đúng (ví dụ “ít hơn hoặc bằng 4 người” **và** “dưới 200 dặm”), dùng toán tử **`&&`**.
-- Thứ tự các nhánh `if` / `else if` quan trọng: nên xử lý rõ ràng trường hợp **`familySize > 4`** (Minivan) — có thể đặt nhánh này **đầu** hoặc **cuối** tùy cách bạn cấu trúc code.
-
-### Ví dụ khung code (tùy chọn)
-
-```js
-let familySize = 2;
-
-function recommendedCar(familySize) {
-
-}
-
-console.log(recommendedCar(familySize, plannedDistanceToDrive));
-```
-
-Bạn có thể tạo file `.js` trong dự án (ví dụ `js-fundamentals/lessons/`) và chạy bằng `node`.
+You will build a small **car rental recommendation** based on **family size** and **planned distance to drive** (miles).
 
 ---
 
@@ -104,21 +69,39 @@ You may structure your solution like this (fill in the conditions):
 
 ```js
 let familySize = 2;
+let plannedDistanceToDrive = 100;
 
-function recommendedCar(familySize) {
-
+function recommendedCar(familySize, plannedDistanceToDrive) {
+  // your logic here
 }
 
 console.log(recommendedCar(familySize, plannedDistanceToDrive));
 ```
 
+You can create a `.js` file in your project (for example under `js-fundamentals/lessons/`) and run it with `node`.
+
 ---
 
 ## Hints
 
-- Use **`&&`** when two conditions must both be true (e.g. family size ≤ 4 **and** distance &lt; 200).
-- Order matters: handle **`familySize > 4`** (Minivan) clearly — often easiest as a separate branch first or last, depending on how you structure `if` / `else if`.
+Please read the requirements **very carefully**.
+
+For example: **"four or less"** is not the same as **"less than four"**. Or **"more than four"** is not the same as **"four or more."**
+
+Write the code for the logic of the function **requirement by requirement**. Try different values for variables `familySize` and `plannedDistanceToDrive`, run the code, and see what it's doing.
+
+You will need to try **all combinations** below, making sure your code follows the requirements:
+
+1. `familySize` **3** and `plannedDistanceToDrive` **199**
+2. `familySize` **3** and `plannedDistanceToDrive` **200**
+3. `familySize` **3** and `plannedDistanceToDrive` **201**
+4. `familySize` **4** and `plannedDistanceToDrive` **199**
+5. `familySize` **4** and `plannedDistanceToDrive` **200**
+6. `familySize` **4** and `plannedDistanceToDrive` **201**
+7. `familySize` **5** and `plannedDistanceToDrive` **199**
+8. `familySize` **5** and `plannedDistanceToDrive` **200**
+9. `familySize` **5** and `plannedDistanceToDrive` **201**
 
 ---
 
-Good luck. / Chúc bạn làm bài tốt.
+Good luck.
